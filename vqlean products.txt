@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V-Qlean Cleaning Products</title>
+
+  <style>
+    /* Apply consistent box model across all elements */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    /* Main body styling with gradient background */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom, #e6f7f5, #cceeea);
+      color: #333;
+    }
+
+    /* Header section styling */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: #0f766e;
+      color: white;
+    }
+
+    /* Main heading */
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    /* Subtitle text */
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    /* Product grid layout using CSS Grid */
+    .products {
+      display: grid;
+      /* Automatically adjust number of columns based on screen size */
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto; /* Centers the grid */
+    }
+
+    /* Individual product card styling */
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    /* Product title */
+    .card h3 {
+      color: #0f766e;
+      margin-bottom: 10px;
+    }
+
+    /* Price styling */
+    .price {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-top: 10px;
+      color: #059669;
+    }
+
+    /* Features section styling */
+    .features {
+      background: #0f766e;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .features p {
+      margin: 10px 0 0;
+    }
+
+    /* Contact section styling */
+    .contact {
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    /* Call-to-action button */
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #059669;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 10px;
+      transition: opacity 0.3s ease; /* Smooth hover effect */
+    }
+
+    /* Button hover and focus states for better UX */
+    .btn:hover,
+    .btn:focus {
+      opacity: 0.85;
+    }
+
+    /* Responsive design for smaller screens */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header section with brand name and tagline -->
+<header>
+  <h1>V-Qlean Cleaning Products</h1>
+  <p>Keep Your Place Sparkling Clean!</p>
+</header>
+
+<!-- Products section displaying all available items -->
+<section class="products">
+
+  <!-- Product 1 -->
+  <div class="card">
+    <h3>Hand Wash (500ml)</h3>
+    <p>Gentle on skin, tough on germs. Leaves hands fresh and clean.</p>
+    <div class="price">Ksh 180</div>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="card">
+    <h3>Laundry Bleach (5L)</h3>
+    <p>Brightens whites and removes stubborn stains.</p>
+    <div class="price">Ksh 600</div>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="card">
+    <h3>Multi-Purpose Liquid Soap (5L)</h3>
+    <p>Perfect for home & office cleaning. Removes grease and dirt effectively.</p>
+    <div class="price">Ksh 600</div>
+  </div>
+
+  <!-- Product 4 -->
+  <div class="card">
+    <h3>Tiles & Ceramics Cleaner (5L)</h3>
+    <p>Removes tough stains and restores shine to tiles and surfaces.</p>
+    <div class="price">Ksh 1300</div>
+  </div>
+
+</section>
+
+<!-- Features section highlighting value proposition -->
+<section class="features">
+  <h2>Why Choose V-Qlean?</h2>
+  <p>✔ High Quality Products | ✔ Affordable | ✔ Safe & Effective | ✔ Trusted Results</p>
+</section>
+
+<!-- Contact and call-to-action section -->
+<section class="contact">
+  <h2>Order Now</h2>
+  <p>📞 +254 723 536 904</p>
+
+  <!-- WhatsApp direct order link -->
+  <a href="https://wa.me/254723536904" class="btn">Order on WhatsApp</a>
+</section>
+
+</body>
+</html>
